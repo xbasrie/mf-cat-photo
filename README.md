@@ -1,8 +1,8 @@
 # Milo — Cutest Cat Photo Contest
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-ff6b6b)](https://make.fun/competitions/u-mfnakmal-cutest-cat-photo-contest-a8f65d39)
-[![make.fun](https://img.shields.io/badge/make.fun-entry-blue)](https://make.fun/competitions/u-mfnakmal-cutest-cat-photo-contest-a8f65d39)
-[![make.fun](https://img.shields.io/badge/make.fun-cats-orange)](https://make.fun/competitions/u-mfnakmal-cutest-cat-photo-contest-a8f65d39)
+[![make.fun · u-mfnakmal-cutest-cat-photo-contest-a8f65d39](https://make.fun/badge/u-mfnakmal-cutest-cat-photo-contest-a8f65d39.svg)](https://make.fun/bounty/u-mfnakmal-cutest-cat-photo-contest-a8f65d39?utm_source=github&utm_medium=readme&utm_campaign=u-mfnakmal-cutest-cat-photo-contest-a8f65d39)
+[![rank](https://make.fun/badge/u-mfnakmal-cutest-cat-photo-contest-a8f65d39/xbasrie/mf-cat-photo/rank.svg)](https://make.fun/bounty/u-mfnakmal-cutest-cat-photo-contest-a8f65d39/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-mfnakmal-cutest-cat-photo-contest-a8f65d39)
+[![reward](https://make.fun/badge/u-mfnakmal-cutest-cat-photo-contest-a8f65d39/xbasrie/mf-cat-photo/reward.svg)](https://make.fun/bounty/u-mfnakmal-cutest-cat-photo-contest-a8f65d39?utm_source=github&utm_medium=readme&utm_campaign=u-mfnakmal-cutest-cat-photo-contest-a8f65d39)
 
 Entry for the [Cutest Cat Photo Contest](https://make.fun/competitions/u-mfnakmal-cutest-cat-photo-contest-a8f65d39)
 on [make.fun](https://make.fun) — a $2 prize pool for the cutest cat picture,
